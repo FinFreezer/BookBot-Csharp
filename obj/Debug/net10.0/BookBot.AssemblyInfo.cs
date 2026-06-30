@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BookBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e4bbd5c2617869993eb3a22839a644484cf3e5b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("BookBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BookBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
