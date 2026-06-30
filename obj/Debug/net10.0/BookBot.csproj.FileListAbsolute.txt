@@ -1,0 +1,14 @@
+/home/fin/csharp/BookBot/bin/Debug/net10.0/BookBot
+/home/fin/csharp/BookBot/bin/Debug/net10.0/BookBot.deps.json
+/home/fin/csharp/BookBot/bin/Debug/net10.0/BookBot.runtimeconfig.json
+/home/fin/csharp/BookBot/bin/Debug/net10.0/BookBot.dll
+/home/fin/csharp/BookBot/bin/Debug/net10.0/BookBot.pdb
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.GeneratedMSBuildEditorConfig.editorconfig
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.AssemblyInfoInputs.cache
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.AssemblyInfo.cs
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.csproj.CoreCompileInputs.cache
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.dll
+/home/fin/csharp/BookBot/obj/Debug/net10.0/refint/BookBot.dll
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.pdb
+/home/fin/csharp/BookBot/obj/Debug/net10.0/BookBot.genruntimeconfig.cache
+/home/fin/csharp/BookBot/obj/Debug/net10.0/ref/BookBot.dll
