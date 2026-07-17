@@ -6,21 +6,21 @@ namespace BookBot
     {
         static void Main(string[] args)
         {
-            if (args.Length < 1)
+            /*if (args.Length < 1)
             {
                 Console.WriteLine("No arguments provided.");
                 Console.WriteLine("Usage: dotnet run <PathToBook>...");
                 return;
             }
-            System.Console.WriteLine();
+            System.Console.WriteLine();*/
             string projectRoot = 
             Path.GetFullPath(
                 Path.Combine(
                     AppDomain.CurrentDomain.BaseDirectory, @"../../../"
                 )
             );
-            //string filePath = Path.Combine(projectRoot, "books", "frankenstein.txt");
-            string filePath = Path.Combine(projectRoot, args[0]);
+            //string filePath = Path.Combine(projectRoot, args[0]);
+            string filePath = Path.Combine(projectRoot, "books", "frankenstein.txt");
             string fileContent = FU.ReadFile(filePath);
             int words = ST.CountWords(fileContent);
             var charDict = ST.CountCharacters(fileContent);
